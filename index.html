@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skylover-Traveler</title>
+<meta name="description" content="Skylover-Traveler - mobile games for Android">
+<style>
+:root{--navy:#0A162C;--sea:#23508A;--mid:#2F6EA6;--amber:#FFB800;--peach:#FFD3A8;--ivory:#F3EAD7;--ink:#16233C;--soft:#51607A;--line:#D5DCE7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.75 "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+html[data-lang=ko] .en,html[data-lang=en] .ko{display:none!important}
+a{color:#1D5BB0;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px}
+.top a.home{font-weight:700;text-decoration:none;color:inherit}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:15px;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;cursor:pointer;opacity:.75}
+.lang button[aria-pressed=true]{opacity:1;font-weight:700;text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:3px;text-underline-offset:7px}
+h1,h2,h3{line-height:1.3;text-wrap:balance}
+h2{font-size:26px;margin:0 0 16px}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:28px 0 48px;font-size:15px;color:var(--soft)}
+footer p{margin:4px 0}
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;width:100%}h1{font-size:38px;margin:56px 0 12px}.g{display:block;margin-top:36px;padding:28px;background:var(--navy);color:#fff;border-radius:8px;text-decoration:none}.g strong{font-size:24px;display:block}.g span{color:#DCE6F5}</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="home" href="./">Skylover-Traveler</a><div class="lang"><button type="button" data-set="ko" lang="ko">한국어</button><button type="button" data-set="en" lang="en">English</button></div></div></header><main class="wrap"><h1>Skylover-Traveler</h1><p class="ko" lang="ko">안드로이드 게임을 만듭니다.</p><p class="en" lang="en">We make games for Android.</p><a class="g" href="skylegacy.html"><strong class="ko" lang="ko">1946 스카이 레거시: 제로 아워</strong><strong class="en" lang="en">1946 SKY LEGACY: ZERO HOUR</strong><span class="ko" lang="ko">세로 화면 3D 슈팅 게임</span><span class="en" lang="en">Portrait 3D shooting game</span></a></main>
+<footer><div class="wrap"><p class="ko" lang="ko">운영자: SKY (대표 LEEHYUN) · 개발자명: Skylover-Traveler</p><p class="en" lang="en">Operator: SKY (LEEHYUN) · Developer name: Skylover-Traveler</p><p class="ko" lang="ko">문의: <a href="mailto:hyunl41@daum.net">hyunl41@daum.net</a></p><p class="en" lang="en">Contact: <a href="mailto:hyunl41@daum.net">hyunl41@daum.net</a></p></div></footer>
+<script>
+(function(){var d=document.documentElement,q=new URLSearchParams(location.search).get('lang');
+function set(l){d.setAttribute('data-lang',l);d.lang=l;document.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===l)})}
+set(q==='ko'||q==='en'?q:((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en'));
+document.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-set'))})})})();
+</script>
+</body>
+</html>
